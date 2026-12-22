@@ -12,6 +12,7 @@ COPY . .
 
 RUN chmod +x mvnw
 RUN ./mvnw -DskipTests package
+RUN jar tf target/*.jar | grep "BOOT-INF/classes/geoip/GeoLite2-City.mmdb"
 
 EXPOSE 8080
 
