@@ -42,3 +42,5 @@ build/
 *.7z
 *.mmdb
 .env
+
+!src/main/resources/geoip/GeoLite2-City.mmdb
